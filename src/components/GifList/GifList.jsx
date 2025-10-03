@@ -1,6 +1,8 @@
+import React from 'react'
+import GifCard from '../GiftCard/GifCard'
 import './GifList.css'
 
-function GifList(gifs) {
+function GifList({gifs}) {
 
   if (gifs.length === 0) {
     return <p className='no-results'> No hay resultados. Intenta con otra palabra 🙈</p>
